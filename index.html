@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="comanda">
+        <header class="cabecalho">
+            <div class="logo">
+                <span class="cantina">Cantina</span>
+                <span class="jaque">da jaque</span>
+            </div>
+
+            <div class="data-box">
+                <input type="date" name="" id="data">
+                <label for="">Data</label>
+            </div>
+        </header>
+
+        <div class="dados-cliente">
+            <div class="linha">
+                <label for="">Nome</label>
+                <input type="text" name="" id="nome" placeholder="Digite o nome">
+            </div>
+
+            <div class="linha-dupla">
+                <div class="campo">
+                    <label for="">Telefone:</label>
+                    <input type="text" name="" id="telefone" placeholder="(27)99999-9999">
+                </div>
+                <div class="campo">
+                    <label for="">Ramal:</label>
+                    <input type="text" name="" id="ramal" placeholder="Ex: 123">
+                </div>
+            </div>
+        </div>
+
+        <table class="tabela">
+            <thead>
+                <tr>
+                    <th>DESCRIÇÂO</th>
+                    <th>PREÇO</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Self Service</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Self Service</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Refrigerante Lata</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Refrigerante 600ml</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Sucos</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Vitaminas</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Água mineral</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Água mineral c/gás</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Sobremesa</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+                <tr>
+                    <td>Outros</td>
+                    <td><input type="number" name="" id="" class="preco" placeholder="0,00" step="0.01"></td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>TOTAL R$</td>
+                    <td id="total">0,00</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <!-- RODAPÉ DA COMANDA -->
+         <footer class="rodape">
+            <p class="frase">"Obrigado Senhor pelo nosso pão de cada dia."</p>
+            <p class="grato">GRATO PELA PREFERÊNCIA</p>
+
+            <div class="botoes">
+                <button id="btnLimpar">Limpar</button>
+                <button id="btnImprimir">Imprimir</button>
+                <button id="btnFinalizar">Finalizar</button>
+            </div>
+         </footer>
+
+    </div>
+
+    <div class="lista-dia">
+        <h2>Comandas do Dia</h2>
+        <p>Total do Dia : R$ <span id="totalDia">0,00</span></p>
+        <ul id="listaComandas"></ul>
+        <button id="btnLimparDia">Limpar Dia</button>
+        <button id="btnDiasAnteriores">Buscar Dias Anteriores</button>
+        <div class="areaDiasAnteriores"></div>
+    </div>
+    <!-- CORPO DA COMANDA -->
+    <div id="modalComanda">
+        <div class="modal-caixa">
+            <h3 class="modal-titulo">Cantina da jaque</h3>
+            <p><b>Data':</b><span id="modalData"></span></p>
+            <p><b>Nome:</b><span id="modalNome"></span></p>
+            <p><b>Yelefone:</b><span id="modalTelefone'"></span></p>
+            <p><b>Ramal:</b><span id="modalRamal"></span></p>
+            <hr>
+            <div id="modalItens"></div>
+            <h3 id="modalTotal"></h3>
+            <button onclick="fechar()" class="btn-fechar-modal">Fechar</button>
+        </div>
+    </div>
+     <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,226 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: lightgrey;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+    flex-direction: column !important;
+    align-items:  center !important;
+}
+
+.comanda{
+    background-color: white;
+    width: 100%;
+    max-width: 620px;
+    border: 2px solid #333;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Cabeçalho */
+.cabecalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.logo{
+    background: #d9d9d9;
+    border: 2px solid #333;
+    border-radius: 20px;
+    padding: 8px 15px;
+    text-align: center;
+    line-height: 1;
+}
+
+.cantina{
+    display: block;
+    font-family: cursive;
+    font-size: 16px;
+}
+
+.jaque{
+    display: block;
+    font-family: cursive;
+    font-size: 24px;
+}
+
+.data-box{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.data-box input{
+    font-size: 16px;
+    padding: 5px;
+    border: none;
+    border-bottom: 1px solid #333;
+    text-align: center;
+}
+
+/* DADOS DO CLIENTE */
+.dados-cliente{
+    margin-top: 15px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.linha{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.linha input{
+    flex: 1;
+    border: none;
+    border-bottom: 1px solid #333;
+    font-size: 17px;
+    padding: 5px;
+}
+
+.linha-dupla{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+.campo{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo input{
+    border: none;
+    border-bottom: 1px solid #333;
+    padding: 5px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.tabela{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border: 1px solid #333;
+}
+
+.tabela th{
+    background: #a6a6a6;
+    padding: 8px;
+    border: 1px solid #333;
+    font-size: 16px;
+}
+
+.tabela td{
+    padding: 8px;
+    border: 1px solid #333;
+    font-size: 16px;
+}
+
+.tabela input.preco{
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    text-align: right;
+    outline: none;
+}
+
+.tabela tfoot td{
+    background: #a6a6a6;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#total{
+    text-align: center;
+    color: #000;
+
+}
+
+.rodape{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.frase{
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 5px;
+}
+
+.grato{
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.botoes{
+    display: flex;
+    gap: 10px;
+}
+
+.botoes button{
+    flex: 1;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: 1px solid #333;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#btnLimpar{
+    background: white;
+}
+
+#btnFinalizar{
+    background: #2e9e4f;
+    color: white;
+    border-color: #2e9e4e;
+}
+
+.lista-dia{
+    width: 100%;
+    max-width: 420px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.lista-dia ul{
+    list-style: none;
+    padding: 0;
+}
+
+.lista-dia li{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #ccc;
+}
+
+@media print{
+    .botoes, .lista-dia{display: none !important;}
+    body{
+        background: white;
+    }
+    .comanda{
+        border: 1px solid #000;
+        box-shadow: none;
+    }
+}
+
